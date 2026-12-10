@@ -1,12 +1,8 @@
-modelFilePath: "api-generation/personal-details/personal-details.xml"
+modelFile: "personal-details.xml"
 modelConfig:
-  packageNames:
-    typesPackage: "Personal Details"
-  typesPackageName: ""
+  typesPackage: "/personal-details"
 dependencies:
-  "Core Types":
-    modelFilePath: "api-generation/core-types/${MTT_MODEL_FILE}"
-    version: "1.0.0"
+  "api-generation/core-types": "1.0.0"
 loader:
   loaderURL: "http://localhost:7010"
   configFilePath: "api-generation/common-config/config/loaders/ea-xmi/config.yaml"
