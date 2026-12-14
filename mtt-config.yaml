@@ -7,9 +7,9 @@ loader:
   loaderURL: "http://localhost:7010"
   configFilePath: "api-generation/common-config/config/loaders/ea-xmi/config.yaml"
 generators:
-  mk-docs:
-    generatorURL: "http://localhost:9020"
-    configFilePath: "api-generation/common-config/config/generators/mkdoc/config.yaml"
-  screening:
-    generatorURL: "http://localhost:9035"
+#  mk-docs:
+#    generatorURL: "http://localhost:9020"
+#    configFilePath: "api-generation/common-config/config/generators/mkdoc/config.yaml"
+  json-schema:
+    generatorURL: "http://localhost:9050"
     configFilePath: "api-generation/common-config/config/generators/reversed/config.yaml"
