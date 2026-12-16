@@ -12,4 +12,4 @@ generators:
 #    configFilePath: "api-generation/common-config/config/generators/mkdoc/config.yaml"
   json-schema:
     generatorURL: "http://localhost:9050"
-    configFilePath: "api-generation/common-config/config/generators/reversed/config.yaml"
+    configFilePath: "api-generation/common-config/config/generators/json-schema/config.yaml"
